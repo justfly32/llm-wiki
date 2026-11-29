@@ -1170,3 +1170,15 @@
 - 개선 제안: ①`yt_analytics_setup.py` 재동의(7일 연속 — 최우선, 사람 1회) ②`collect_cron_errors.py` 소문자 매칭 1줄 ③analytics 실패 시 `retention.csv` 덮어쓰기 금지 ④`retention.csv` 데이터 < 50행이면 경보(무음 결손 감지) ⑤k-shorts 첫 커밋으로 롤백 지점 확보 ⑥`.restart_pending.json` 22일 미이행 → 예방 재시작 시점 결정
 - daily 페이지: concepts/daily/2026-11-29.md 생성
 
+
+## [2026-11-30] daily-sync | 인덱스 +409/+75, 레지스트리 59개 폴더(신규 0), 크론 에러 집계기 0건·소문자 script failed 1건 미탐, 작업 변경 5,858개(요약 516)
+
+- 색인: 총 **14,508 → 14,580 (+72)** — 신규 409 · 갱신 75 · 스킵 2. **prune ≈337**(스킬 재편으로 삭제된 SKILL.md 반영). `index.db` **166.7MiB ≈174.8MB**(전일 168.4MiB ≈176.6MB, −1.7MiB), 원본 합계 1,431.4MB(전일 1,432.0). 루트별 projects 11,898 / hermes 2,320 / wiki 219 / documents 143
+- 레지스트리: **59개 폴더 (git 24 / 로컬 35) — 신규 0**. k-shorts 13,647→**19,050**(cutsheet_1129pm2 494·edit 185·thumbs 66) · recon-chronicle 4,532→4,534 · story-workshop 232→233. 최신 커밋일 golf-swing-repo·my-media-agent·post1 11-29~30
+- 크론: 집계기 24h **0건**, `output/` 교차확인 24h FAILED 헤더 0건. **다만 소문자 `Status: script failed` 1건 미탐** = `튜브소설 유튜브 매일 2편 예약` `0166672b49e0` 11-29 17:07 — `UPLOAD_FAIL EP10/EP11: /tmp/ep1N_desc.txt 없음`. `/tmp` 메타 소실이 원인이고 EP12·EP13도 같은 경로라 연쇄 실패 예정 → **조치 필요**. 미탐 원인 `collect_cron_errors.py`가 `"FAILED"` 대문자만 매칭(패치 대기 8일째)
+- 기능 결손 지속: `영상허브 갱신(07:40)` `79717d2c6a04` — `retention.csv` 4행(데이터 3)·`daily_views.csv` 4행 = **유지율 0편 8일째**. 조회수 통계는 정상(14행 4,353뷰 👍19). `yt_analytics_setup.py` 재동의 필요(사람 1회)
+- 게이트웨이: 11-23 23:29 기동(pid 1094) → **가동 6일 6시간**. 재귀 한도 계열 에러 없음. `.restart_pending.json` mtime 11-29 23:24이나 `requested_at`=11-07 09:23:56 그대로(**23일째 미이행**)
+- 작업 변경 5,858 raw → 요약 516 (AppleDouble 0): **golf-swing-repo 112(커밋 20) — EP2 「해외 톱10」 착수: 자막 정본→문장별 나레이션(Charon 48kHz·5.6자/초)+느린문장 자동검출·클립 움직임 전수 판정 73(스윙56/약함8/정지9, 축소평균 폐기)·프로그램 나란히보기 헤드리스 캡처(capSplit)·3분할 panels(실사+3D 1920x960)·포즈 판정 기준 정정·`docs/STATE.md` 신설·EP1 최종 332MB+업로드 도구(11-30 20:00 KST 예약)**, **skills 11커밋 — content-pipeline 69개 → 6 카테고리 분해·T0 라우터 4개 routers/ 승격·20KB 초과 34개 references 분리(1,118KB→444KB, −60%)·이름 클러스터 24→8 병합·루트 허브 10개 강등·FilmCraft 3스킬 병합**, **my-media-agent 21(커밋 1 `b29fead`) — skill_drift_check·shrink_skills 도구·영상제작_표준과정 갱신·골프 업로드 도구 2종·23:30 통계 14행 4,353뷰 👍19·retention 3행 유지**, **k-shorts 91 — 전부 `tmp_*_1129am/pm` 소재발굴·후보diff·컷시트 검증(cutsheet_1129pm2 494)·trending 04:56 갱신, 단 11-29 발행 0건 → AI 해외화제 11-28 2편 이후 2일 공백**, **recon-chronicle — EP10/EP11 업로드 실패, EP12/13 pending(전부 `/tmp` desc)**, **story-workshop 6 — snapshot 2026-11-30 356건·early 05:05·observations 03:00**, **auto-trading 1 — 11-28 주간: KOSPI 4,915.68(+0.94%)·코스닥 +9.81%·총자산 4,671,022(+13,755/+0.30%)·bear 34거래일·노출 0.0·금 21주 9.85%·기준 대비 −6.58%**, post1 `fec7701`, memories `826b650`
+- ⚠ 미커밋: k-shorts **38**(`main` unborn 8일째) · auto-trading 14 · ani-maker 4 · my-media-agent 3 / 비git: story-workshop · recon-chronicle
+- 개선 제안: ①`tube_upload_daily.py` desc/thumb를 `/tmp` → `tube_s1/meta/` 영구 경로(또는 queue 인라인) + 실패 시 status pending 유지, EP10~13 재생성 후 재시도 ②`yt_analytics_setup.py` 재동의(8일째, 사람 1회) ③`collect_cron_errors.py` 소문자 `Status: script failed` 매칭 추가 ④k-shorts 첫 커밋 ⑤`.restart_pending.json` 23일째 → 예방 재시작 시점 결정
+- daily 페이지: concepts/daily/2026-11-30.md 생성
