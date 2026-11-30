@@ -1,7 +1,7 @@
 ---
 title: 프로젝트 레지스트리 (전체 폴더 현황)
-created: 2026-11-30
-updated: 2026-11-30
+created: 2026-12-01
+updated: 2026-12-01
 type: projects
 tags: [registry, projects, folder-map, 중복방지]
 links: [[index]]
@@ -12,7 +12,7 @@ links: [[index]]
 > **목적:** 폴더 **인벤토리**(무엇이 어디에 있는지) — 기계가 만든다. 손으로 고치지 않는다.
 > 작업을 **시작하는 진입점**은 `~/projects/AGENTS.md` 다. 이 문서는 그 지도에서 링크로 들어온다.
 > 자동 생성: `python3 ~/wiki/scripts/generate_project_registry.py` (갱신 시 재실행)
-> Last updated: 2026-11-30
+> Last updated: 2026-12-01
 
 ## 규칙 (중복 방지)
 
@@ -31,13 +31,13 @@ links: [[index]]
 
 | 폴더 | 설명 | remote | 최근 커밋 |
 |------|------|--------|----------|
+| `  golf-swing-repo` | - | justfly32/golf-swing | 2026-12-01 |
+| `  ani-maker` | - | justfly32/ani-maker | 2026-11-30 |
 | `  arch-maker` | AI 기반 건축 명세 분석 및 3D BIM(Building Information Modeling) 시각화 스튜디오입니다. | justfly32/arch-maker | 2026-11-30 |
 | `  auto-trading` | 한국 주식 자동매매 — Mock 가상매매 검증 → NH투자증권 모의투자 → 실전 전환 완료 (500만원). | - | 2026-11-30 |
 | `✅ enterprise-search` | 암호화(DRM) 저장 파일 → 권한 기반 인덱싱 → 하이브리드 검색 → RAG 답변 | justfly32/enterprise-search | 2026-11-30 |
-| `  golf-swing-repo` | - | justfly32/golf-swing | 2026-11-30 |
 | `  my-media-agent` | 다양한 생성형 AI 이미지, 영상 및 LLM 모델을 자유롭게 스위칭하며 콘텐츠를 제작할 수 있는 통합 미디어 에이전트 CLI입니다. | justfly32/my-media-agent | 2026-11-30 |
 | `  post1` | - | justfly32/post1 | 2026-11-30 |
-| `  ani-maker` | - | justfly32/ani-maker | 2026-11-28 |
 | `  golf-ball-explorer` | 골프공 30종 데이터베이스 + three.js 단면/비행 시각화. 영상 제작과 웹 도구에 같은 데이터를 쓴다. | - | 2026-11-19 |
 | `  web-craft` | - | - | 2026-11-19 |
 | `  blender-vse-mcp` | Blender Video Sequence Editor 를 헤드리스로 조작하는 MCP 서버. | - | 2026-10-21 |
@@ -79,18 +79,18 @@ links: [[index]]
 | `  html-slides` | 브라우저에서 열면 바로 발표 가능한 인터랙티브 슬라이드. | 14 |
 | `  html2pptx` | HTML 디자인을 PPTX로 최대한 보존 변환하는 도구. | 15 |
 | `  internet-checker` | SKB, KT, LGU+ 통신 3사의 초고속인터넷 주소별 서비스 가용성을 한 번에 조회하는 도구입니다. | 15 |
-| `  k-shorts-automaker` | - | 19808 |
+| `  k-shorts-automaker` | - | 20462 |
 | `  k-shorts-automator_tmp` | - | 14 |
 | `  kakao-hybrid-adapter` | [GPTers 글 «카톡 매크로 시대 끝? …»](https://www.gpters.org/dev/post/kakaotalk-macro-era-how-lEVSOKmyNxOqCtI)에서 다룬 아키텍처를 코드로 옮긴 예 | 22 |
-| `  lotto-predictor` | 1231회차 전체 데이터 기반 번호별 확률 학습 예측 모델. | 39 |
+| `  lotto-predictor` | 1231회차 전체 데이터 기반 번호별 확률 학습 예측 모델. | 40 |
 | `  orchestration-workflow` | - | 1 |
 | `✅ pc-llm-dashboard` | PC 상태 확인 + LLM 사용량 확인 통합 모니터링 대시보드. | 25 |
 | `  personal-site` | - | 90 |
 | `  phone-report` | - | 8 |
-| `  recon-chronicle` | - | 4534 |
+| `  recon-chronicle` | - | 4536 |
 | `  sangga-tax-calc` | 상가주택(1층 근린생활시설 + 주거층)을 신축 → 보유 → 임대 → 처분하는 과정의 | 37 |
 | `✅ simpli-gif-maker` | 텍스트 설명을 받아 간단한 졸라맨 GIF 애니메이션을 생성합니다. | 4232 |
-| `  story-workshop` | - | 269 |
+| `  story-workshop` | - | 270 |
 | `  three-demos` | - | 381 |
 | `  useful-sites` | - | 1 |
 | `  web-crawler-work` | - | 23 |
