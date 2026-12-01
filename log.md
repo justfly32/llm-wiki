@@ -1195,3 +1195,14 @@
 - ⚠ 미커밋: k-shorts **42** · auto-trading 17 · my-media-agent 8 · ani-maker 4 · arch-maker 2 · enterprise-search 2 / 비git: story-workshop · recon-chronicle
 - 개선 제안: ①`tube_upload_daily.py` desc/thumb `/tmp` → `tube_s1/meta/`(또는 queue 인라인) + 실패 시 `pending` 유지, EP10~13 재생성 후 재시도 ②`collect_cron_errors.py` 소문자 `script failed`·`UPLOAD_FAIL` 매칭 추가(9일째 대기) ③`yt_analytics_setup.py` 재동의(9일째, 사람 1회) ④k-shorts 첫 커밋(9일째 unborn) ⑤`.restart_pending.json` 24일째 → 예방 재시작 시점 결정
 - daily 페이지: concepts/daily/2026-12-01.md 생성 · index.md Learnings 5→**9건** 자동 재생성(누락 4건 복구: 정규화좌표·측정기오탐·카드조판·캐시)
+
+## [2026-12-02] daily-sync | 인덱스 +2,428/+72(총 16,835), 레지스트리 60개 폴더(신규 1 = comfy-local), 크론 에러 집계기 0건·실패 0건, 작업 변경 2,545개(요약)
+
+- 색인: 신규 **2,428** / 갱신 72 / 스킵 50, 총 **16,835**(전일 14,734 → **+2,101** = 신규 2,428 − prune 327). 원본 합계 **1,490.5MB**, **index.db 201.2MB**(전일 176.6, **+24.6MB**). 루트별 projects 14,111 / hermes 2,346 / wiki 230 / documents 148. 유형별 code 6,855 · config 4,952 · doc 3,357 · image 721 · web 502 · pptx 104
+- 증가의 정체: **comfy-local 신규 설치**(12-01 23:44 ComfyUI 클론 13GB·models 10GB·upstream `3b91771`)가 2,128행 = 신규의 **87%**. 작업 성과가 아닌 **툴체인 설치** — EXCLUDE_PATHS 정책 후보(승인 대기로만 기록, 스크립트 미변경)
+- 레지스트리: **60개 폴더 (git 24 / 로컬 36) — 신규 1 `comfy-local`**. 파일수 변동 k-shorts 20,462→2,052 · recon-chronicle 4,536→113 = **12-01 22:15 외장 이관**(`/Volumes/My Passport/ssd_archive_20261201/`) 반영
+- 크론: 집계기 24h **0건**. 36h 헤더 교차확인 후보 2건(`28ea…` 자기 실행파일 · `a65fb… `daily-memory-to-notion` 12-02 00:05) **모두 프롬프트 문자열 오탐**. 72h `Status:` 스캔 실제 실패 = 11-29 17:07 · 11-30 17:10 **2건뿐**, 82개 job 전부 `last_status=ok`
+- ⚠ **예방 경보**: `튜브소설 2편 예약`(`0166672b49e0`) 큐 폴더 `recon-chronicle/tube_s1` 이 외장 이관으로 소실 → 오늘 17:00 `QUEUE.read_text()` `FileNotFoundError` **실패 확정**. 보관 큐 done 8 / error 4(EP10~13) — `error` 는 재시도 대상 아니라 경로 복구해도 자동 재개 없음
+- 작업 변경 3,339 raw → **2,545**(AppleDouble 0), 커밋 8저장소 35건: **golf-swing-repo 20**(2편 A `9eZ7ml5F6TQ` 12/02 20:00 · B `KRahd5SoH3E` 12/04 20:00 예약, 2편-B 첫 조립 568.7초·오디오 정본 533.8초) · **my-media-agent 9**(할로윈 단편 ep01 43컷 프리비즈 124.0초 + `tools/gen` 지역별 inpaint 로 인물 생존 32/43, 전부 로컬 0원, EVIDENCE.md) · **ani-maker 3**(다인원·소품·CUBE_SIZE·three 자동 복구) · post1 1 · ComfyUI 1 · web-craft 1
+- 미커밋: k-shorts **43**(`main` unborn 10일째) · auto-trading 17 · ani-maker 4 · arch-maker 2 · enterprise-search 2 / 디스크 여유 **44Gi**(직전 12GB → 회복) / 게이트웨이 11-23 23:29 기동 **8일 6시간** · `.restart_pending.json` 25일째 미이행 · 유지율 0편 **11일째**(retention 3행)
+- daily 페이지: `concepts/daily/2026-12-02.md` 생성 · index.md Learnings 9건 재생성 · Daily 카탈로그 추가 · git 백업
