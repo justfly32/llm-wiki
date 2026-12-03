@@ -1218,3 +1218,11 @@
 - 디스크 여유 **25Gi**(전일 44Gi, **−19Gi**): `/private/tmp` **15G** 중 golf `ep2_preview` 7.5G + `ep2_players_v2` 2.5G = 10G + comfy 모델 +5G. tmp 스테이징 정리는 BJ 판단(자동 삭제 금지)
 - 게이트웨이 11-23 23:29 기동(pid 1094) **9일 6시간** · 재귀 한도 계열 에러 없음 · `~/.hermes/state.db` 3.3GB · 유지율 0편 **12일째**(retention 12-02 3행, Analytics 재동의 사람 1회)
 - daily 페이지: `concepts/daily/2026-12-03.md` 생성 · index.md Learnings 9건 재생성(`카드-조판` frontmatter title 보강) · Daily 카탈로그 추가 · git 백업
+## [2026-12-04] daily-sync | 인덱스 +153/−2(총 17,181), 레지스트리 60개 폴더(신규 0), 크론 에러 1건(튜브소설 script failed · 조치 필요), 작업 변경 285개(요약)
+- 인덱스: 신규 **153** / 갱신 60 / 텍스트 없음 스킵 2, 총 **17,181**(전일 17,029 → **+152** = 153 − 2 스킵 + prune 1). 원본 합계 1,509.1MB(전일 1,508.2), **index.db 206.4MiB ≈216MB**(전일 205.0, +1.4MiB). 루트별 projects 14,426 / hermes 2,371 / wiki 232 / documents 152. 유형별 code 6,930 · config 5,095 · doc 3,475 · image 721 · web 512 · pptx 104
+- 레지스트리: 60개 폴더(git 24 / 로컬 36) — 신규 0, 날짜·최근커밋일만 갱신
+- 크론: 24h 1건 = `튜브소설 유튜브 매일 2편 예약`(0166672b49e0) 12-03 17:00 `script failed` — `tube_upload_daily.py:28` `FileNotFoundError`(큐 폴더 12-01 22:15 외장 이관). 3일 연속 동일. 36h 교차확인 실제 1건(daily-sync 자기 실행파일 오탐 제외). 82 job = ok 75 / error 1 / 미실행 6. 큐 done 8 / error 4(EP10~13, `/tmp` desc 소실). **오늘 17:00 재실패 예정 → 경로 갱신 또는 pause 는 사람 결정**
+- 작업 변경 2,400 raw → 285(AppleDouble 0), 커밋 4저장소 9건: my-media-agent 6(단편 3편 — 우산 147.6초 12-05 20:00 `OF_DQ6nQUe8` · 시간을 사는 노인 153.0초 12-07 20:00 `qTzg1XQR0nc` · 반쪽-식탁 131.1초 업로드 전 / Lyria 3 Pro BGM 전환 $0.16 / 2.5D 클레이 정본), post1 `a53599d`, skills `e2d67fe`, memories `5eec903`
+- 미커밋: k-shorts 46(unborn 12일째) · auto-trading 17 · ani-maker 4 · arch-maker 2 · my-media-agent **0**
+- 디스크 여유 53Gi(25→53Gi, +28Gi · /private/tmp 14G 유지) · 게이트웨이 10일 6시간 · state.db 3.3GB · 유지율 3행 13일째
+- daily 페이지: `concepts/daily/2026-12-04.md` 생성 · index.md Learnings 9건 재생성 · git 백업
