@@ -1226,3 +1226,14 @@
 - 미커밋: k-shorts 46(unborn 12일째) · auto-trading 17 · ani-maker 4 · arch-maker 2 · my-media-agent **0**
 - 디스크 여유 53Gi(25→53Gi, +28Gi · /private/tmp 14G 유지) · 게이트웨이 10일 6시간 · state.db 3.3GB · 유지율 3행 13일째
 - daily 페이지: `concepts/daily/2026-12-04.md` 생성 · index.md Learnings 9건 재생성 · git 백업
+
+## [2026-12-05] daily-sync | 인덱스 +160/−3,041(총 14,300), 레지스트리 60개 폴더(신규 0), 크론 에러 1건(튜브소설 script failed · job paused), 작업 변경 250개(요약)
+- 인덱스: 신규 **160** / 갱신 53 / 텍스트 없음 스킵 14, 총 **14,300**(전일 17,181 → **−2,881** = 신규 160 − prune 3,041). 원본 합계 1,499.4MB, **index.db 189.9MiB**(전일 206.4MiB, −16.5MiB). 루트별 projects 11,525 / hermes 2,388 / wiki 233 / documents 154
+- **★ 총계 급감 원인 = 외장 이관(버그 아님)**: 12-04 16:19~17:49 `ssd_archive_20261204` 생성 — **46GB / 116,853파일**. `series/` 9편 **24,441파일**(건축-이야기 10,380·소리를보는아이 4,284·반쪽-식탁 3,870·심해 2,435·할로윈 1,641·기억복원 805·자동차-원리 689·비오는날의우산 190·시간을사는노인 147) + `MI8/lawyer-promotion-agent` 27,189 + `Movies/golf` 87. rsync 검증 후 **git 추적분(kept_tracked 1~95)만 남기고 로컬 삭제** → 색인 projects 14,426→11,525(−2,901)
+- 레지스트리: 60개 폴더(git 24 / 로컬 36) — 신규 0, 날짜·최근커밋일만 갱신
+- 크론: 24h 1건 = `튜브소설 유튜브 매일 2편 예약`(0166672b49e0) 12-04 17:00 `script failed` — `tube_upload_daily.py:28` `QUEUE.read_text()` `FileNotFoundError`(12-01 외장 이관). **4일 연속 동일 원인.** 단 **job 이 이제 `enabled:false`**(state scheduled·last_status error) → 오늘 17:00 재실패 없음. 큐 done 8 / error 4(EP10~13, 재개 경로 없음 — 재활성화 시 즉시 재실패). 36h 교차확인 실제 1건(daily-sync 자기 실행파일 오탐 제외). **81 job 중 24h 실행 35 = ok 34/error 1, 미실행 46**. 미탐 패치 14일째
+- 작업 변경 2,336 raw → 250(AppleDouble 31, comfy-local 31건 전량 `._`), 커밋 4저장소 5건: my-media-agent 2(수취인불명 ep01 23컷·282초·$10.32·클립 33·mp4 96·최종 v1~v5 / 기획 「하루를 반복하는 소년」 12컷 150초), post1 `2af52a9`, skills `5758d75`, memories `d5252db`
+- ⚠ **새 리스크**: 「반쪽-식탁」 ep01(업로드 전)의 로컬 자산이 이관으로 전부 외장행 — 로컬엔 `script.json`만. 업로드·썸네일 교체는 외장 마운트 필수(「우산」은 12-05 20:00 예약 `OF_DQ6nQUe8` 유튜브측 완료)
+- 미커밋: k-shorts 46(unborn 13일째) · my-media-agent 10 · auto-trading 17 · ani-maker 4 · arch-maker 2
+- 디스크 여유 64Gi(53→64Gi, +11Gi · /private/tmp 15G 유지) · 게이트웨이 11일 6시간 · state.db 3.3GB · 유지율 3행 14일째
+- daily 페이지: `concepts/daily/2026-12-05.md` 생성 · index.md Learnings 9건 유지(변동 없음) · git 백업

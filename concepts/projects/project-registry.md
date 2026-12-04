@@ -1,7 +1,7 @@
 ---
 title: 프로젝트 레지스트리 (전체 폴더 현황)
-created: 2026-12-04
-updated: 2026-12-04
+created: 2026-12-05
+updated: 2026-12-05
 type: projects
 tags: [registry, projects, folder-map, 중복방지]
 links: [[index]]
@@ -12,7 +12,7 @@ links: [[index]]
 > **목적:** 폴더 **인벤토리**(무엇이 어디에 있는지) — 기계가 만든다. 손으로 고치지 않는다.
 > 작업을 **시작하는 진입점**은 `~/projects/AGENTS.md` 다. 이 문서는 그 지도에서 링크로 들어온다.
 > 자동 생성: `python3 ~/wiki/scripts/generate_project_registry.py` (갱신 시 재실행)
-> Last updated: 2026-12-04
+> Last updated: 2026-12-05
 
 ## 규칙 (중복 방지)
 
@@ -31,8 +31,8 @@ links: [[index]]
 
 | 폴더 | 설명 | remote | 최근 커밋 |
 |------|------|--------|----------|
-| `  my-media-agent` | 다양한 생성형 AI 이미지, 영상 및 LLM 모델을 자유롭게 스위칭하며 콘텐츠를 제작할 수 있는 통합 미디어 에이전트 CLI입니다. | justfly32/my-media-agent | 2026-12-03 |
-| `  post1` | - | justfly32/post1 | 2026-12-03 |
+| `  my-media-agent` | 다양한 생성형 AI 이미지, 영상 및 LLM 모델을 자유롭게 스위칭하며 콘텐츠를 제작할 수 있는 통합 미디어 에이전트 CLI입니다. | justfly32/my-media-agent | 2026-12-04 |
+| `  post1` | - | justfly32/post1 | 2026-12-04 |
 | `  ani-maker` | - | justfly32/ani-maker | 2026-12-01 |
 | `  golf-swing-repo` | - | justfly32/golf-swing | 2026-12-01 |
 | `  web-craft` | - | - | 2026-12-01 |
@@ -72,7 +72,7 @@ links: [[index]]
 | `  car-year-lookup` | - | 296 |
 | `  city-timelapse` | - | 258 |
 | `  claude-cowork-guide` | - | 1 |
-| `  comfy-local` | - | 4779 |
+| `  comfy-local` | - | 4849 |
 | `  craft-clis` | - | 117 |
 | `  diet-calc` | - | 12 |
 | `  geomdan-design-contract` | - | 11 |
@@ -80,10 +80,10 @@ links: [[index]]
 | `  html-slides` | 브라우저에서 열면 바로 발표 가능한 인터랙티브 슬라이드. | 14 |
 | `  html2pptx` | HTML 디자인을 PPTX로 최대한 보존 변환하는 도구. | 15 |
 | `  internet-checker` | SKB, KT, LGU+ 통신 3사의 초고속인터넷 주소별 서비스 가용성을 한 번에 조회하는 도구입니다. | 15 |
-| `  k-shorts-automaker` | - | 7219 |
+| `  k-shorts-automaker` | - | 8915 |
 | `  k-shorts-automator_tmp` | - | 14 |
 | `  kakao-hybrid-adapter` | [GPTers 글 «카톡 매크로 시대 끝? …»](https://www.gpters.org/dev/post/kakaotalk-macro-era-how-lEVSOKmyNxOqCtI)에서 다룬 아키텍처를 코드로 옮긴 예 | 22 |
-| `  lotto-predictor` | 1231회차 전체 데이터 기반 번호별 확률 학습 예측 모델. | 40 |
+| `  lotto-predictor` | 1231회차 전체 데이터 기반 번호별 확률 학습 예측 모델. | 42 |
 | `  orchestration-workflow` | - | 1 |
 | `✅ pc-llm-dashboard` | PC 상태 확인 + LLM 사용량 확인 통합 모니터링 대시보드. | 25 |
 | `  personal-site` | - | 90 |
@@ -91,7 +91,7 @@ links: [[index]]
 | `  recon-chronicle` | - | 113 |
 | `  sangga-tax-calc` | 상가주택(1층 근린생활시설 + 주거층)을 신축 → 보유 → 임대 → 처분하는 과정의 | 37 |
 | `✅ simpli-gif-maker` | 텍스트 설명을 받아 간단한 졸라맨 GIF 애니메이션을 생성합니다. | 4232 |
-| `  story-workshop` | - | 273 |
+| `  story-workshop` | - | 274 |
 | `  three-demos` | - | 381 |
 | `  useful-sites` | - | 1 |
 | `  web-crawler-work` | - | 23 |
